@@ -9,7 +9,7 @@ Transformation: Swap X and Y Axes. Filter out all rows Dec-22 and above. Aggrega
 
 Source: population
 Transformation: remove ", California" to match county names, remove extra formatting
-Filter: 2025 only
+Filter: 2023-2025 only
 
 
 Target: counties
