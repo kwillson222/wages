@@ -1,0 +1,20 @@
+Source: cqew-2023-2025q4 - CQEW
+
+https://publish.data.ca.gov/api/3/action/datastore_search?resource_id=119eef38-3b59-499f-8f7c-9bea4768469d
+
+Source: median-house-price-by-county - California association of realtors (CAR) Median Prices of Existing Single Family Homes
+
+https://carorg.sharepoint.com/:x:/s/CAR-RE-PublicProducts/EQr6lTtx5_hCmRawI-XHBkoBt0otrc47S8XAem4f8UAMrw?e=thXabK
+
+
+Median Price (existing single-family detached homes only) 	
+*Note	LA Metro is a 5-county region that includes Los Angeles County, Orange County, Riverside County, San Bernardino County, and Ventura County
+	Inland Empire includes Riverside County and San Bernardino County
+	S.F. Bay Area has been redefined to include the following counties: Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, and Sonoma
+
+
+Source: population
+
+US Census Bureau 
+
+https://www.census.gov/data/tables/time-series/demo/popest/2020s-counties-total.html

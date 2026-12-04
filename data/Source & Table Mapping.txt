@@ -1,0 +1,35 @@
+Source: qcew-2023-2025q4
+Transformation: None
+Filters: Time Period - Annual, NAICS Level - 6
+Calculate: Average Yearly Wages
+Target Columns: All but 'Time Period', 'NAICS Level', 'NAICS Code', '1st Month Emp', '2nd Month Emp', '3rd Month Emp'
+
+Source: median-house-price-by-county 
+Transformation: Swap X and Y Axes. Filter out all rows Dec-22 and above. Aggregate rows Jan-23 through Dec-23 into 2023, taking average of values. Do the same for 2024 and 2025. Create Year column. Create County column. Create median_price column. Create Region column - All False except CA, LA Metro, Central Coast, Central Valley, Far North, Inland Empire, S.F. Bay Area, SoCal
+
+Source: population
+Transformation: remove ", California" to match county names, remove extra formatting
+Filter: 2025 only
+
+
+Target: counties
+Source: cqew-2023-2025q4
+Filters: Area Type - County
+Aggregate: Area Name - three instances of each county name, one per year, take sum of Establishments, sum of Average Monthly Employment, average of Average Weekly Wages, average of Average Yearly Wages
+Add From median-house-price-by-county: median_price, join on County and Year. Do not include Region = True rows.
+Add From population: 
+Target Columns: Area Name, Year, Establishments, Average Monthly Employment, Average Weekly Wages, Average Yearly Wages
+
+
+Target: industries
+Source: cqew-2023-2025q4
+Filters: Area Type - 'California - Statewide', 
+Aggregate: Area Name - three instances of each industry name, one per year
+Add From median-house-price-by-county: median_price, Region = CA, Join on Year.
+Target Columns: Industry Name, Year, Establishments, Average Monthly Employment, Average Weekly Wages, Average Yearly Wages
+
+
+
+
+
+

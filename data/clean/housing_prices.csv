@@ -1,0 +1,184 @@
+County,Year,median_price,Region
+California,2023,815177,False
+California,2024,867418,False
+California,2025,877523,False
+Alameda,2023,1210917,False
+Alameda,2024,1291622,False
+Alameda,2025,1273708,False
+Amador,2023,433099,False
+Amador,2024,433208,False
+Amador,2025,438708,False
+Butte,2023,426556,False
+Butte,2024,443838,False
+Butte,2025,456479,False
+Calaveras,2023,473250,False
+Calaveras,2024,475396,False
+Calaveras,2025,456688,False
+Contra Costa,2023,842178,False
+Contra Costa,2024,879975,False
+Contra Costa,2025,872329,False
+Del Norte,2023,365500,False
+Del Norte,2024,362026,False
+Del Norte,2025,375625,False
+El Dorado,2023,654685,False
+El Dorado,2024,684468,False
+El Dorado,2025,684625,False
+Fresno,2023,408866,False
+Fresno,2024,422570,False
+Fresno,2025,435866,False
+Glenn,2023,345125,False
+Glenn,2024,352188,False
+Glenn,2025,347417,False
+Humboldt,2023,431160,False
+Humboldt,2024,434939,False
+Humboldt,2025,427554,False
+Imperial,2023,355116,False
+Imperial,2024,383594,False
+Imperial,2025,411929,False
+Kern,2023,379140,False
+Kern,2024,393223,False
+Kern,2025,401887,False
+Kings,2023,365938,False
+Kings,2024,365754,False
+Kings,2025,365745,False
+Lake,2023,328521,False
+Lake,2024,339725,False
+Lake,2025,340065,False
+Lassen,2023,236404,False
+Lassen,2024,251972,False
+Lassen,2025,258000,False
+Los Angeles,2023,819354,False
+Los Angeles,2024,881403,False
+Los Angeles,2025,898058,False
+Madera,2023,417564,False
+Madera,2024,431896,False
+Madera,2025,441188,False
+Marin,2023,1600417,False
+Marin,2024,1672417,False
+Marin,2025,1614583,False
+Mariposa,2023,416750,False
+Mariposa,2024,437333,False
+Mariposa,2025,453429,False
+Mendocino,2023,501958,False
+Mendocino,2024,508974,False
+Mendocino,2025,499269,False
+Merced,2023,383872,False
+Merced,2024,406133,False
+Merced,2025,421651,False
+Mono,2023,950688,False
+Mono,2024,993282,False
+Mono,2025,1015000,False
+Monterey,2023,913434,False
+Monterey,2024,943070,False
+Monterey,2025,954450,False
+Napa,2023,892271,False
+Napa,2024,936500,False
+Napa,2025,955138,False
+Nevada,2023,543188,False
+Nevada,2024,560807,False
+Nevada,2025,550579,False
+Orange,2023,1261667,False
+Orange,2024,1388079,False
+Orange,2025,1418308,False
+Placer,2023,655189,False
+Placer,2024,658660,False
+Placer,2025,665331,False
+Plumas,2023,365983,False
+Plumas,2024,423337,False
+Plumas,2025,409979,False
+Riverside,2023,610200,False
+Riverside,2024,627567,False
+Riverside,2025,635632,False
+Sacramento,2023,526024,False
+Sacramento,2024,548590,False
+Sacramento,2025,546984,False
+San Benito,2023,757349,False
+San Benito,2024,803500,False
+San Benito,2025,781287,False
+San Bernardino,2023,468617,False
+San Bernardino,2024,485283,False
+San Bernardino,2025,497941,False
+San Diego,2023,931918,False
+San Diego,2024,1003473,False
+San Diego,2025,1019167,False
+San Francisco,2023,1553125,False
+San Francisco,2024,1636375,False
+San Francisco,2025,1697647,False
+San Joaquin,2023,534225,False
+San Joaquin,2024,551375,False
+San Joaquin,2025,543700,False
+San Luis Obispo,2023,875432,False
+San Luis Obispo,2024,916250,False
+San Luis Obispo,2025,928829,False
+San Mateo,2023,1936917,False
+San Mateo,2024,2072167,False
+San Mateo,2025,2127250,False
+Santa Barbara,2023,1070914,False
+Santa Barbara,2024,1173288,False
+Santa Barbara,2025,1357572,False
+Santa Clara,2023,1741333,False
+Santa Clara,2024,1906226,False
+Santa Clara,2025,1990198,False
+Santa Cruz,2023,1226833,False
+Santa Cruz,2024,1312750,False
+Santa Cruz,2025,1309733,False
+Shasta,2023,374126,False
+Shasta,2024,376308,False
+Shasta,2025,380477,False
+Siskiyou,2023,295563,False
+Siskiyou,2024,321188,False
+Siskiyou,2025,313908,False
+Solano,2023,585603,False
+Solano,2024,591967,False
+Solano,2025,589683,False
+Sonoma,2023,829037,False
+Sonoma,2024,838935,False
+Sonoma,2025,835207,False
+Stanislaus,2023,454708,False
+Stanislaus,2024,474729,False
+Stanislaus,2025,477912,False
+Sutter,2023,415271,False
+Sutter,2024,438940,False
+Sutter,2025,443371,False
+Tehama,2023,321636,False
+Tehama,2024,331125,False
+Tehama,2025,350079,False
+Trinity,2023,304432,False
+Trinity,2024,299508,False
+Trinity,2025,290327,False
+Tulare,2023,362233,False
+Tulare,2024,376368,False
+Tulare,2025,382243,False
+Tuolumne,2023,408317,False
+Tuolumne,2024,409642,False
+Tuolumne,2025,401167,False
+Ventura,2023,890750,False
+Ventura,2024,924295,False
+Ventura,2025,940958,False
+Yolo,2023,608232,False
+Yolo,2024,617506,False
+Yolo,2025,632779,False
+Yuba,2023,436806,False
+Yuba,2024,440979,False
+Yuba,2025,443771,False
+LA Metro,2023,759792,True
+LA Metro,2024,817935,True
+LA Metro,2025,836239,True
+Central Coast,2023,962250,True
+Central Coast,2024,1011812,True
+Central Coast,2025,1064848,True
+Central Valley,2023,469046,True
+Central Valley,2024,492282,True
+Central Valley,2025,495479,True
+Far North,2023,373542,True
+Far North,2024,381929,True
+Far North,2025,386542,True
+Inland Empire,2023,562399,True
+Inland Empire,2024,591227,True
+Inland Empire,2025,601548,True
+S.F. Bay Area,2023,1217479,True
+S.F. Bay Area,2024,1306646,True
+S.F. Bay Area,2025,1303667,True
+SoCal,2023,796846,True
+SoCal,2024,855125,True
+SoCal,2025,871836,True
